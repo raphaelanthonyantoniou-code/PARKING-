@@ -1,0 +1,9 @@
+# Deploys the barbershop site (static files, no build step).
+[build]
+  publish = "barbershop"
+  command = ""
+
+[[headers]]
+  for = "/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
